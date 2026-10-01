@@ -2,9 +2,11 @@
 
 I am an Engineering Physics graduate from Instituto Superior Técnico with a strong background in analytical problem-solving and a passion for software engineering, modern web development, and applied AI. Currently, I am a Software Engineering Intern on the Workflows team at Cloudflare. Prior to this, I was a Software Engineering Intern at Intapp, where I built React and TypeScript cloud applications, automated SRE data pipelines, and designed high-performance agentic RAG workflows. Backed by a strong foundation in Python, TypeScript, and Docker, alongside a Bachelor's thesis focused on optimizing LLM orchestration using LangGraph and MCP, I thrive on solving complex technical challenges and building scalable, high-impact systems.
 
-### Experience  
+### Experience 
+-  **Systems Engineer @ Cloudflare** <br>
+
 -  **Software Engineering Intern @ Cloudflare** <br>
-   *Joining the Cloudflare Workflows team.*
+   *Cloudflare Workflows team.*
    
 -  **Software Engineering Intern @ Intapp** <br>
    *Built a Service Catalog with React and TypeScript, engineered a Python RAG agent, powered by GPT-4.1 Mini, to aid in system design ideation and review, and developed a data pipeline with Python, SQL, and Power BI to provide reliability metrics across internal products.*

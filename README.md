@@ -5,7 +5,7 @@ BSc Engineering Physics at [IST](https://tecnico.ulisboa.pt)
 
 ### About me
 
-I am an Engineering Physics graduate from Instituto Superior Técnico with a strong background in analytical problem-solving and a passion for software engineering, cloud platforms, and applied AI. Currently, I am a Systems Engineer on the Go-to-Market Engineering team at Cloudflare, where I previously interned and built a multi-agent document review pipeline with Cloudflare Workflows, Workers AI, AI Gateway, and MCP. Prior to this, I was a Software Engineering Intern at Intapp, where I built a React and TypeScript service catalog on Azure, a Python RAG agent for architecture reviews, and SRE data pipelines. I have a strong foundation in TypeScript, Python, and SQL, and wrote my Bachelor's thesis on optimizing LLM and MCP selection for agentic workflows with LangGraph.
+I am a Systems Engineer on the Go-to-Market Engineering team at Cloudflare, with a passion for software engineering, cloud platforms, and applied AI. I joined Cloudflare as a Software Engineering Intern, building a multi-agent document review pipeline with Cloudflare Workflows, Workers AI, AI Gateway, and MCP. Before that, I was a Software Engineering Intern at Intapp, where I built a React and TypeScript service catalog on Azure, a Python RAG agent for architecture reviews, and SRE data pipelines. I hold a Bachelor's degree in Engineering Physics from Instituto Superior Técnico, with a thesis at Intapp on optimizing LLM and MCP selection for agentic workflows with LangGraph.
 
 ### Contact
 

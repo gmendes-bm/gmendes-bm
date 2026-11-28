@@ -9,7 +9,7 @@ I am a Systems Engineer on the Go-to-Market Engineering team at Cloudflare, with
 
 ### Contact
 
-[gmendes.bm@gmail.com](mailto:gmendes.bm@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gmendes-bm/) · [Website](https://portfolio.gmendes-bm.workers.dev) · [Resume](https://portfolio.gmendes-bm.workers.dev/resume.pdf)
+[gmendes.bm@gmail.com](mailto:gmendes.bm@gmail.com) | [linkedin.com/in/gmendes-bm](https://www.linkedin.com/in/gmendes-bm/) | [github.com/gmendes-bm](https://github.com/gmendes-bm) | [portfolio.gmendes-bm.workers.dev](https://portfolio.gmendes-bm.workers.dev) | [Resume](https://portfolio.gmendes-bm.workers.dev/resume.pdf)
 
 ### Experience
 

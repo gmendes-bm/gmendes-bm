@@ -1,47 +1,50 @@
 ## Guilherme Mendes
 
-I am an Engineering Physics graduate from Instituto Superior Técnico with a strong background in analytical problem-solving and a passion for software engineering, modern web development, and applied AI. Currently, I am a Software Engineering Intern on the Workflows team at Cloudflare. Prior to this, I was a Software Engineering Intern at Intapp, where I built React and TypeScript cloud applications, automated SRE data pipelines, and designed high-performance agentic RAG workflows. Backed by a strong foundation in Python, TypeScript, and Docker, alongside a Bachelor's thesis focused on optimizing LLM orchestration using LangGraph and MCP, I thrive on solving complex technical challenges and building scalable, high-impact systems.
+Systems Engineer at [Cloudflare](https://www.cloudflare.com)<br>
+BSc Engineering Physics at [IST](https://tecnico.ulisboa.pt)
 
-### Experience 
--  **Systems Engineer @ Cloudflare** <br>
+### About me
 
--  **Software Engineering Intern @ Cloudflare** <br>
-   *Cloudflare Workflows team.*
-   
--  **Software Engineering Intern @ Intapp** <br>
-   *Built a Service Catalog with React and TypeScript, engineered a Python RAG agent, powered by GPT-4.1 Mini, to aid in system design ideation and review, and developed a data pipeline with Python, SQL, and Power BI to provide reliability metrics across internal products.*
+I am an Engineering Physics graduate from Instituto Superior Técnico with a strong background in analytical problem-solving and a passion for software engineering, cloud platforms, and applied AI. Currently, I am a Systems Engineer on the Go-to-Market Engineering team at Cloudflare, where I previously interned and built a multi-agent document review pipeline with Cloudflare Workflows, Workers AI, AI Gateway, and MCP. Prior to this, I was a Software Engineering Intern at Intapp, where I built a React and TypeScript service catalog on Azure, a Python RAG agent for architecture reviews, and SRE data pipelines. I have a strong foundation in TypeScript, Python, and SQL, and wrote my Bachelor's thesis on optimizing LLM and MCP selection for agentic workflows with LangGraph.
+
+### Contact
+
+[gmendes.bm@gmail.com](mailto:gmendes.bm@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gmendes-bm/) · [Website](https://portfolio.gmendes-bm.workers.dev) · [Resume](https://portfolio.gmendes-bm.workers.dev/resume.pdf)
+
+### Experience
+
+-  **Systems Engineer @ [Cloudflare](https://www.cloudflare.com)** <br>
+   *Go-to-Market Engineering Team.*
+
+-  **Software Engineering Intern @ [Cloudflare](https://www.cloudflare.com)** <br>
+   *Built a multi-agent document review pipeline on Cloudflare Workflows, Workers AI, AI Gateway and MCP, cutting manual review time for 3,600+ users.*
+
+-  **Software Engineering Intern @ [Intapp](https://www.intapp.com)** <br>
+   *Developed a React and TypeScript service catalog on Azure for 600+ engineers, a Python RAG agent for architecture reviews and an incident pipeline for SRE teams.*
 
 ### Education
--  **Bachelor's Degree in Engineering Physics Student @ Instituto Superior Técnico** <br>
-   *GPA: 15.7/20* <br>
-   *Coursework: Foundations of Programming (18/20), Introduction to Robotics (18/20), Digital Systems (19/20), Electronics (18/20)*
+
+-  **Bachelor's Degree in Engineering Physics @ [Instituto Superior Técnico](https://tecnico.ulisboa.pt)** <br>
+   *GPA: 15.7/20 · Academic Honors: Top 25% (2024/2025)*
 
 ### Projects
-- **AI-Powered Visual Search for Marketplaces** <!--([Website](#) | [Source Code](#))--> <br>
-  *Engineered a Chrome extension leveraging OpenAI CLIP embeddings to enable image-based product search on Vinted, built a Flask backend to rank listings via cosine similarity, and developed a responsive JavaScript frontend to dynamically render matched products.*
 
-- **Optimizing LLM and MCP Selection for Agentic Workflows in Legal Services at Intapp** | Bachelor's Thesis (Grade: 19/20) <br>
-  *An MCP-powered AI agent automating legal contract clause extraction within Intapp's framework under strict governance constraints. Orchestrated a LangGraph and GPT-4o-mini workflow to match baseline GPT-5 performance, slashing costs by 9.5x and latency by 2.2x while supporting a FastAPI natural-language chat interface for database operations. Built with Python, LangGraph, FastAPI, and MCP.*
+- **Optimizing LLM and MCP Selection for Agentic Workflows in Legal Services** | Bachelor's Thesis at Intapp (Grade: 19/20) <br>
+  *Designed an MCP-powered LangGraph agent for legal clause extraction, closing 73% of the gap to GPT-5 with GPT-4o-mini at 9.5x lower cost.*
 
-- **Pathfinding Algorithm Visualizer** ([Website](https://gmendes-bm.github.io/maze-solver/) | [Source Code](https://github.com/gmendes-bm/maze-solver)) <br>
-  *Developed an interactive web application to visualize BFS and DFS algorithms with a custom maze generator, implementing real-time animations and dynamic grid updates using JavaScript, HTML, and CSS.*
+- **AI-Powered Visual Search for Marketplaces** | Chrome extension <br>
+  *Built a Chrome extension with a Flask backend that finds visually similar Vinted listings from a photo using OpenAI CLIP embeddings, with 80%+ retrieval accuracy.*
 
-### Contact me at
-:email: [**gmendes.bm@gmail.com**](mailto:gmendes.bm@gmail.com) &nbsp;|&nbsp; ![Linkedin](https://i.sstatic.net/gVE0j.png) [**in/gmendes-bm**](https://linkedin.com/in/gmendes-bm)
+### Skills
 
-<br>
+**Languages & Frameworks**
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/typescript-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/typescript-light.svg" alt="TypeScript" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/javascript-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/javascript-light.svg" alt="JavaScript" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/python-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/python-light.svg" alt="Python" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/sql-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/sql-light.svg" alt="SQL" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/hono-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/hono-light.svg" alt="Hono" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/react-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/react-light.svg" alt="React" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/tailwind-css-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/tailwind-css-light.svg" alt="Tailwind CSS" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/html-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/html-light.svg" alt="HTML" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/css-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/css-light.svg" alt="CSS" height="35"></picture>
 
-### Languages
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**Cloud & Data**
 
-### Frameworks & Libraries
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/cloudflare-developer-platform-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/cloudflare-developer-platform-light.svg" alt="Cloudflare Developer Platform: Workers, Durable Objects, Workflows, D1, Workers AI, AI Gateway" height="96"></picture><br> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/azure-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/azure-light.svg" alt="Azure" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/docker-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/docker-light.svg" alt="Docker" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/sqlite-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/sqlite-light.svg" alt="SQLite" height="35"></picture>
 
-### Tools
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white)
+**AI & Agents**
 
-
-
-<!-- Created with GPRM ( https://gprm.itsvg.in ) -->
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/langgraph-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/langgraph-light.svg" alt="LangGraph" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/mcp-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/mcp-light.svg" alt="MCP" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/rag-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/rag-light.svg" alt="RAG" height="35"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="https://portfolio.gmendes-bm.workers.dev/badges/litellm-dark.svg"><img src="https://portfolio.gmendes-bm.workers.dev/badges/litellm-light.svg" alt="LiteLLM" height="35"></picture>
